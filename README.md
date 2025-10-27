@@ -42,6 +42,20 @@ The following is a conceptual sketch of how this EGM library can be viewed, in r
 * [Boost C++ Libraries](https://www.boost.org)
 * [Google Protocol Buffers](https://developers.google.com/protocol-buffers)
 
+* Protocol Buffers Install:
+
+- Ubuntu/Debian distro manager:
+```bash
+sudo apt update
+sudo apt install -y protobuf-compiler libprotobuf-dev
+```
+
+- Validation:
+```bash
+protoc --version
+# should print something like: libprotoc 3.x.x
+```
+
 ### Limitations
 
 This library is intended to be used with the UDP variant of EGM, and it supports the following EGM modes:
